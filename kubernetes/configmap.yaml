@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nextcloud-config
+  namespace: nextcloud
+
+data:
+  # mariadb config
+  MYSQL_HOST: "mariadb"
+  MYSQL_PORT: "3306"
+  MYSQL_DATABASE: "nextcloud"
+  MYSQL_USER: "nextcloud"
+  MYSQL_ROOT_USER: "root"
+
+  # nextcloud config
+  NEXTCLOUD_HOST: "nextcloud"
+  NEXTCLOUD_PORT: "80"
+  NEXTCLOUD_TRUSTED_DOMAINS: "nextcloud"
+
+  # onlyoffice config
+  ONLYOFFICE_HOST: "onlyoffice"
+  ONLYOFFICE_PORT: "80"
+  JWT_ENABLED: "true"
+
+  # integr url hostname
+  ONLYOFFICE_INTERNAL_URL: "http://onlyoffice/"
+  NEXTCLOUD_INTERNAL_URL: "http://nextcloud/"
